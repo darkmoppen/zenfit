@@ -5,7 +5,7 @@
 ## 🔗 Notable links
 
 - **Website:** https://darkmoppen.github.io/zenfit/
-- can also be install by clicking on install as an app popup on mobiles and desktops 
+- can also be install by clicking on install as an app popup on mobiles and desktops.
 - (lite APK recommended for a better, smoother experience)
 - **Lite APK:** https://drive.google.com/file/d/1UR4XsoVRzaZ5Vah7Uethx-aa6z8Sh1Vz/view?usp=sharing (might not work now because redirect will be fixed soon)
 
